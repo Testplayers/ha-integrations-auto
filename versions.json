@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-09T08:58:09Z",
+  "built_at": "2026-11-30T10:55:58Z",
   "integrations": {
     "longyan_water": {
       "version": "1.0.0",
@@ -7,16 +7,16 @@
       "updated_at": "2026-09-21T03:59:32Z"
     },
     "state_grid": {
-      "version": "0.10.0",
-      "ref": "f3c79106 (2026-09-28)",
+      "version": "0.11.0",
+      "ref": "6bf8d1ef (2026-11-28)",
       "source": "stevenjoezhang/hass-state-grid (main 分支)",
-      "updated_at": "2026-10-05T08:08:34Z"
+      "updated_at": "2026-11-30T10:55:57Z"
     },
     "zr_gas": {
-      "version": "2.2.4",
-      "ref": "v2.2.4",
-      "source": "yahooor/zr-gas-ha (v2.2.4)",
-      "updated_at": "2026-11-09T08:58:09Z"
+      "version": "2.2.9",
+      "ref": "v2.2.9",
+      "source": "yahooor/zr-gas-ha (v2.2.9)",
+      "updated_at": "2026-11-30T10:55:58Z"
     }
   }
 }
